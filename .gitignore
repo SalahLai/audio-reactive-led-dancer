@@ -1,0 +1,24 @@
+# PlatformIO
+.pio/
+.vscode/
+*.code-workspace
+*.bin
+*.elf
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*.json
+
+# Media (User-provided)
+*.mp3
+*.wav
+*.flac
+
+# OS
+.DS_Store
+Thumbs.db
